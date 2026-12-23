@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I stopped between 9 and 10 because my inspection sticker expired in "
-    "March and the landlord, who ignores every notice, is finally trapped "
-    "with one."
+    "I'm not stuck, I'm protesting: my inspection sticker expired in March, "
+    "the landlord ignores every notice, so between 9 and 10 I trapped him "
+    "inside one."
 )
 
 
